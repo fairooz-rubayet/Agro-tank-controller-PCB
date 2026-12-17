@@ -1,0 +1,27 @@
+﻿# KiCad local/project noise
+*.kicad_prl
+*.kicad_pcb.lck
+*.kicad_sch.lck
+*.kicad_pro.lck
+*-backups/
+*.bak
+*.tmp
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+_autosave-*
+*.autosave
+# build artifacts / local tools
+logs/
+_fp_staging/
+agro_k8.dsn
+agro_k8.ses
+board-dump.json
+board-preview.png
+drc_k8.rpt
+drc.txt
+check_overlaps.py
+dump_board.py
+fix_board.py
+render_dump.py
+__pycache__/
